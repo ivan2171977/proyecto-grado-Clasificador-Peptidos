@@ -1,0 +1,122 @@
+======================================================================
+REPORTE DE CLASIFICACIÓN DE PÉPTIDOS ANTICANCERÍGENOS
+======================================================================
+
+Fecha: 2026-01-07 03:00:53
+
+Conjunto de datos:
+  - Muestras de entrenamiento: 960
+  - Muestras de prueba: 240
+  - Número de características: 52
+
+----------------------------------------------------------------------
+RESULTADOS DE LOS MODELOS
+----------------------------------------------------------------------
+
+MLP:
+  CV Accuracy: 0.9146 (+/- 0.0199)
+  Test Accuracy: 0.9583
+  Precision: 0.9508
+  Recall: 0.9667
+  F1-Score: 0.9587
+  MCC: 0.9168
+  ROC-AUC: 0.9892
+
+Logistic_Regression:
+  CV Accuracy: 0.9260 (+/- 0.0163)
+  Test Accuracy: 0.9542
+  Precision: 0.9580
+  Recall: 0.9500
+  F1-Score: 0.9540
+  MCC: 0.9084
+  ROC-AUC: 0.9901
+
+SVM_Linear:
+  CV Accuracy: 0.9250 (+/- 0.0117)
+  Test Accuracy: 0.9542
+  Precision: 0.9504
+  Recall: 0.9583
+  F1-Score: 0.9544
+  MCC: 0.9084
+  ROC-AUC: 0.9902
+
+SVM_RBF:
+  CV Accuracy: 0.9208 (+/- 0.0145)
+  Test Accuracy: 0.9500
+  Precision: 0.9576
+  Recall: 0.9417
+  F1-Score: 0.9496
+  MCC: 0.9001
+  ROC-AUC: 0.9896
+
+Gradient_Boosting:
+  CV Accuracy: 0.9198 (+/- 0.0126)
+  Test Accuracy: 0.9458
+  Precision: 0.9573
+  Recall: 0.9333
+  F1-Score: 0.9451
+  MCC: 0.8919
+  ROC-AUC: 0.9876
+
+AdaBoost:
+  CV Accuracy: 0.9198 (+/- 0.0097)
+  Test Accuracy: 0.9333
+  Precision: 0.9262
+  Recall: 0.9417
+  F1-Score: 0.9339
+  MCC: 0.8668
+  ROC-AUC: 0.9874
+
+KNN:
+  CV Accuracy: 0.9125 (+/- 0.0179)
+  Test Accuracy: 0.9292
+  Precision: 0.9478
+  Recall: 0.9083
+  F1-Score: 0.9277
+  MCC: 0.8591
+  ROC-AUC: 0.9682
+
+Naive_Bayes:
+  CV Accuracy: 0.9156 (+/- 0.0166)
+  Test Accuracy: 0.9208
+  Precision: 0.9550
+  Recall: 0.8833
+  F1-Score: 0.9177
+  MCC: 0.8440
+  ROC-AUC: 0.9772
+
+Random_Forest:
+  CV Accuracy: 0.9083 (+/- 0.0117)
+  Test Accuracy: 0.9167
+  Precision: 0.9386
+  Recall: 0.8917
+  F1-Score: 0.9145
+  MCC: 0.8344
+  ROC-AUC: 0.9819
+
+Extra_Trees:
+  CV Accuracy: 0.9146 (+/- 0.0142)
+  Test Accuracy: 0.9167
+  Precision: 0.9310
+  Recall: 0.9000
+  F1-Score: 0.9153
+  MCC: 0.8338
+  ROC-AUC: 0.9843
+
+Decision_Tree:
+  CV Accuracy: 0.8594 (+/- 0.0216)
+  Test Accuracy: 0.8625
+  Precision: 0.8595
+  Recall: 0.8667
+  F1-Score: 0.8631
+  MCC: 0.7250
+  ROC-AUC: 0.8625
+
+----------------------------------------------------------------------
+MEJOR MODELO: MLP
+----------------------------------------------------------------------
+  Accuracy: 0.9583
+  F1-Score: 0.9587
+  MCC: 0.9168
+
+======================================================================
